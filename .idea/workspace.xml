@@ -1,29 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="8597d0f7-3a7d-41f5-8032-59251221d7f5" name="Changes" comment="decomposition SessionList.vue">
-      <change afterPath="$PROJECT_DIR$/client/src/components/Pagination.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/components/bookings/BookingTableRow.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/components/modals/BookingEditModal.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/components/modals/RoundEditModal.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/components/modals/RoundPlayerEditModal.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/components/modals/VenueEditModal.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/components/rounds/RoundCard.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/components/rounds/RoundPlayerCard.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/components/venues/VenueTableRow.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/src/utils/excel.js" afterDir="false" />
+    <list default="true" id="8597d0f7-3a7d-41f5-8032-59251221d7f5" name="Changes" comment="create Pagination.vue">
+      <change afterPath="$PROJECT_DIR$/client/src/pages/TOTPPage.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/venue/permissions.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/client/src/pages/AboutPage.vue" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/pages/AboutPage.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/client/src/pages/BookingList.vue" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/pages/BookingList.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/client/src/pages/RoundDetail.vue" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/pages/RoundDetail.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/client/src/pages/RoundList.vue" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/pages/RoundList.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/client/src/pages/RulesPage.vue" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/pages/RulesPage.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/client/src/pages/SessionList.vue" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/pages/SessionList.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/client/src/pages/VenueList.vue" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/pages/VenueList.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client/src/components/NavBar.vue" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/components/NavBar.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client/src/utils/excel.js" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/utils/excel.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/venue/api.py" beforeDir="false" afterPath="$PROJECT_DIR$/venue/api.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venue/management/commands/generate_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/venue/management/commands/generate_data.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venue/serializers.py" beforeDir="false" afterPath="$PROJECT_DIR$/venue/serializers.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -106,7 +91,7 @@
       <recent name="C:\Users\anuch\PycharmProjects\PersonalCatalog\app" />
     </key>
   </component>
-  <component name="RunManager" selected="npm.dev">
+  <component name="RunManager" selected="Django Server.server">
     <configuration name="Test: venue.tests" type="DjangoTestsConfigurationType" temporary="true">
       <module name="PersonalCatalog" />
       <option name="ENV_FILES" value="" />
@@ -292,12 +277,12 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Django Server.server" />
-      <item itemvalue="Django tests.Test: venue.tests.SessionViewSetTestCase.test_create_session" />
       <item itemvalue="Django tests.Test: venue.tests.RoundPlayerViewSetTestCase.test_create_round_player" />
+      <item itemvalue="Django tests.Test: venue.tests.SessionViewSetTestCase.test_create_session" />
       <item itemvalue="Django tests.Test: venue.tests" />
-      <item itemvalue="npm.dev" />
       <item itemvalue="Python.tests" />
+      <item itemvalue="Django Server.server" />
+      <item itemvalue="npm.dev" />
     </list>
     <recent_temporary>
       <list>
@@ -354,7 +339,10 @@
       <workItem from="1794896223441" duration="9439000" />
       <workItem from="1794967670426" duration="4940000" />
       <workItem from="1794993741493" duration="1393000" />
-      <workItem from="1795235801402" duration="4074000" />
+      <workItem from="1795235801402" duration="4107000" />
+      <workItem from="1795362388198" duration="304000" />
+      <workItem from="1796177332906" duration="2637000" />
+      <workItem from="1796442918528" duration="2100000" />
     </task>
     <task id="LOCAL-00001" summary="first commit">
       <option name="closed" value="true" />
@@ -484,7 +472,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794900690810</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="create Pagination.vue">
+      <option name="closed" value="true" />
+      <created>1795240615474</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1795240615474</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -518,7 +514,8 @@
     <MESSAGE value="add gamer" />
     <MESSAGE value="crate faker" />
     <MESSAGE value="decomposition SessionList.vue" />
-    <option name="LAST_COMMIT_MESSAGE" value="decomposition SessionList.vue" />
+    <MESSAGE value="create Pagination.vue" />
+    <option name="LAST_COMMIT_MESSAGE" value="create Pagination.vue" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PersonalCatalog$Test__venue_tests.coverage" NAME="Test: venue.tests Coverage Results" MODIFIED="1791340141571" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />

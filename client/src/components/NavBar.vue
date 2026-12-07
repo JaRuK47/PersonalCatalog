@@ -23,6 +23,9 @@ async function onLogoutButtonClick() { await profileStore.logout(); }
           <li class="nav-item"><router-link class="nav-link" to="/sessions">Сессии</router-link></li>
           <li class="nav-item"><router-link class="nav-link" to="/rounds">Партии</router-link></li>
 
+          <li class="nav-item" v-if="isAuthenticated">
+            <router-link class="nav-link" to="/totp">TOTP</router-link>
+          </li>
           <li class="nav-item" v-if="isAuthenticated && !isManager">
             <router-link class="nav-link" to="/my-games">Мои игры</router-link>
           </li>
